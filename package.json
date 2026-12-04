@@ -1,0 +1,7 @@
+{
+  "name": "iz-pyli-terminal",
+  "version": "1.9.0",
+  "private": true,
+  "scripts": { "start": "node src/terminal.cjs" },
+  "engines": { "node": ">=20" }
+}
